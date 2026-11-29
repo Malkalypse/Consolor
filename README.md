@@ -15,7 +15,7 @@ This project uses [Deppend](https://github.com/Malkalypse/Deppend) to manage its
 
 ### Using an Installed Copy of Deppend
 
-- **Download this project and its dependencies** into `./dependencies/`:
+- **Download this project and its dependencies**:
   ```bash
   deppend Consolor
   ```
@@ -26,7 +26,7 @@ This project uses [Deppend](https://github.com/Malkalypse/Deppend) to manage its
 
 ### Without Installing Deppend (Run Directly From GitHub)
 
-- **Download this project and its dependencies** into `./dependencies/`:
+- **Download this project and its dependencies**:
   ```bash
   curl -fsSL https://raw.githubusercontent.com/Malkalypse/Deppend/main/deppend.sh | bash -s -- Consolor
   ```
