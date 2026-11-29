@@ -15,9 +15,9 @@ This project uses [Deppend](https://github.com/Malkalypse/Deppend) to manage its
 
 ### Using an Installed Copy of Deppend
 
-- **Download this project and its dependencies**:
+- **Clone this project and install its dependencies**:
   ```bash
-  deppend Consolor
+  deppend -c Consolor
   ```
 - **Or, if you already cloned this repository**, run `deppend` from the folder containing `deps.txt`:
   ```bash
@@ -26,15 +26,15 @@ This project uses [Deppend](https://github.com/Malkalypse/Deppend) to manage its
 
 ### Without Installing Deppend (Run Directly From GitHub)
 
-- **Download this project and its dependencies**:
+- **Clone this project and install its dependencies**:
   ```bash
-  curl -fsSL https://raw.githubusercontent.com/Malkalypse/Deppend/main/deppend.sh | bash -s -- Consolor
+  curl -fsSL https://raw.githubusercontent.com/Malkalypse/Deppend/main/deppend.sh | bash -s -- -c Consolor
   ```
 - **Or, if you already cloned this repository**, run from the folder containing `deps.txt`:
   ```bash
   curl -fsSL https://raw.githubusercontent.com/Malkalypse/Deppend/main/deppend.sh | bash
   ```
-
+  
 ## Basic Usage
 
 ```php
